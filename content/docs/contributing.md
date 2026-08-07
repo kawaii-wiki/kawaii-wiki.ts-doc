@@ -24,4 +24,4 @@ toc: true
 
 変更理由、範囲、テスト結果、互換性、スクリーンショットを示します。小さくレビュー可能な変更を優先し、データ移行やAPI変更にはアップグレード手順を付けます。
 
-ソース: [GitHub](https://github.com/hjosugi/kawaii-wiki.ts)
+ソース: [GitHub](https://github.com/kawaii-wiki/kawaii-wiki.ts)

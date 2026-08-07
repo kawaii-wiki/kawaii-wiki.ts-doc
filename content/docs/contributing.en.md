@@ -24,4 +24,4 @@ Include the expected behavior, actual behavior, reproduction steps, URL, screen 
 
 Provide the reason for the change, scope, test results, compatibility, and screenshots. Prioritize small, reviewable changes, and include upgrade instructions for data migrations or API changes.
 
-Source: [GitHub](https://github.com/hjosugi/kawaii-wiki.ts)
+Source: [GitHub](https://github.com/kawaii-wiki/kawaii-wiki.ts)
