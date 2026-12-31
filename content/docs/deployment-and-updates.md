@@ -16,7 +16,7 @@ toc: true
 
 ## Railway
 
-Docker Imageに `ghcr.io/hjosugi/kawaii-wiki.ts:VERSION`、Volumeに `/data`、PORTに `4000` を設定します。公開ドメインと `KAWAII_WIKI_PUBLIC_ORIGIN` を一致させます。
+Docker Imageに `ghcr.io/kawaii-wiki/kawaii-wiki.ts:VERSION`、Volumeに `/data`、PORTに `4000` を設定します。公開ドメインと `KAWAII_WIKI_PUBLIC_ORIGIN` を一致させます。
 
 ## 更新
 
@@ -26,7 +26,7 @@ Docker Imageに `ghcr.io/hjosugi/kawaii-wiki.ts:VERSION`、Volumeに `/data`、P
 4. 再デプロイ
 5. health、ログイン、検索、添付を確認
 
-1.xのDBマイグレーションは起動時に自動適用されます。`latest` の無条件追従より、現在の安定版 `1.0.32` のような固定タグを推奨します。`main`には安定版タグより後の未リリース変更も含まれるため、ソースビルドを使う場合はコミットSHAも固定してください。
+1.xのDBマイグレーションは起動時に自動適用されます。`latest` の無条件追従より、[リリース一覧](https://github.com/kawaii-wiki/kawaii-wiki.ts/releases)の版番号を固定することを推奨します。ソースビルドを使う場合はコミットSHAも固定してください。
 
 SQLiteからPostgreSQL/MySQLへ移行するときは、単に `DATABASE_DRIVER` を変更せず、[[docs/database-and-search|データベースと検索]] のdry-run・移行・検証手順を実行します。
 

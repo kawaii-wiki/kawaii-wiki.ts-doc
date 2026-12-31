@@ -9,7 +9,6 @@ toc: true
 
 # Databases and search
 
-This page tracks `kawaii-wiki.ts` `main` at commit `1774e5d`. The latest stable tag is `v1.0.32`, while PostgreSQL, MySQL, the Admin backend report, and Elasticsearch work include unreleased changes made after that tag. Installations using only stable images should not depend on those unreleased features until the next release.
 
 ## Available database drivers
 

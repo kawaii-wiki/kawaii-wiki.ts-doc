@@ -20,7 +20,7 @@ docker run -d --name kawaii-wiki --restart unless-stopped \
   -p 4000:4000 \
   -v kawaii-wiki-data:/data \
   -e KAWAII_WIKI_FTS_TOKENIZER=trigram \
-  ghcr.io/hjosugi/kawaii-wiki.ts:1
+  ghcr.io/kawaii-wiki/kawaii-wiki.ts:1
 ```
 
 Open [http://localhost:4000/setup](http://localhost:4000/setup) in your browser. On the first startup, a secure JWT secret is automatically generated at `/data/.jwt-secret` and will be retained as long as the same volume is used.
@@ -39,4 +39,4 @@ Stop with `docker compose down`, and view logs with `docker compose logs -f wiki
 
 In production, use HTTPS, persistent volumes, regular backups, and fixed version tags. If using external secret management, you can explicitly set `JWT_SECRET` as a random value of 32 bytes or more.
 
-The current stable tag is `1.0.32`. See [[docs/database-and-search.en|Databases and Search]] for the distinction between stable images and unreleased features available only on source `main`.
+To pin a version, use a version number from the [releases](https://github.com/kawaii-wiki/kawaii-wiki.ts/releases) in place of `:1`.

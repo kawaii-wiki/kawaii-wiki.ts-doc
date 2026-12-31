@@ -13,7 +13,7 @@ toc: true
 # kawaii-wiki.ts — 設計とアーキテクチャ
 
 全体像と*なぜそうしたか*について。セットアップと1分間の概要は
-[README](../README.md)を参照してください。実装状況とロードマップは[HANDOFF.md](HANDOFF.md)を参照してください。
+[README](readme.ja.md)を参照してください。実装状況とロードマップは[HANDOFF.md](handoff.ja.md)を参照してください。
 
 ## Wiki.jsとの違い
 

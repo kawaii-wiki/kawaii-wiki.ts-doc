@@ -13,7 +13,7 @@ toc: true
 # kawaii-wiki.ts — Handoff / 引き継ぎ資料
 
 A practical guide for whoever picks this up next (human or AI). The user-facing overview is in
-[../README.md](../README.md); this document is the **developer handoff**: current status, why
+[../README.md](readme.md); this document is the **developer handoff**: current status, why
 things are the way they are, what bit us, and exactly where to plug in the next features.
 
 - **As of:** 2026-07-11

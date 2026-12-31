@@ -35,4 +35,3 @@ You can perform cross-searches of page titles, content, and labels using the sea
 
 ## Implementation Tracking
 
-These docs have been audited through `kawaii-wiki.ts` `main` at commit `1774e5d`. The latest stable tag is `v1.0.32`; later PostgreSQL/MySQL work is identified as unreleased.

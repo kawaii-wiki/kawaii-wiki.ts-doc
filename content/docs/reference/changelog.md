@@ -9,7 +9,7 @@ toc: true
 
 > ソース: `CHANGELOG.md` — このページはリポジトリの英語原文です。
 
-> The source changelog currently ends at `1.0.29`. Tags `v1.0.30` through `v1.0.32` and later unreleased `main` work are summarized in [[docs/database-and-search.en|Databases and Search]] where they affect operation.
+> This copy of the changelog ends at 1.0.29. See the [current CHANGELOG](https://github.com/kawaii-wiki/kawaii-wiki.ts/blob/main/CHANGELOG.md) for later releases.
 
 # Changelog
 

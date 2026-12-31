@@ -16,7 +16,7 @@ Mount `/data` to a persistent volume. The Docker image generates the JWT secret 
 
 ## Railway
 
-Set the Docker image to `ghcr.io/hjosugi/kawaii-wiki.ts:VERSION`, mount the volume at `/data`, and set the PORT to `4000`. Make sure the public domain matches `KAWAII_WIKI_PUBLIC_ORIGIN`.
+Set the Docker image to `ghcr.io/kawaii-wiki/kawaii-wiki.ts:VERSION`, mount the volume at `/data`, and set the PORT to `4000`. Make sure the public domain matches `KAWAII_WIKI_PUBLIC_ORIGIN`.
 
 ## Update
 
@@ -26,7 +26,7 @@ Set the Docker image to `ghcr.io/hjosugi/kawaii-wiki.ts:VERSION`, mount the volu
 4. Redeploy
 5. Check health, login, search, and attachments
 
-Database migrations for version 1.x are applied automatically at startup. Prefer a fixed stable tag such as the current `1.0.32` instead of following `latest` without review. Because `main` includes unreleased changes after the stable tag, pin a commit SHA when building from source.
+Database migrations for version 1.x are applied automatically at startup. Prefer a fixed version from the [releases](https://github.com/kawaii-wiki/kawaii-wiki.ts/releases) instead of following `latest` without review. When building from source, pin a commit SHA.
 
 To move from SQLite to PostgreSQL or MySQL, do not only change `DATABASE_DRIVER`; follow the dry-run, migration, and verification procedure in [[docs/database-and-search.en|Databases and Search]].
 

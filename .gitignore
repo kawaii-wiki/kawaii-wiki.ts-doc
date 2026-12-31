@@ -4,3 +4,7 @@
 .codex/skills/graphify/
 .codex/hooks.json
 graphify-out/
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
+.vitepress/pages/

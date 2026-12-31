@@ -9,7 +9,6 @@ toc: true
 
 > Source: `README.md`
 
-> Version note: the exact-version example below remains `1.0.9` in the source README. The latest stable tag verified for this documentation update is `v1.0.32`.
 
 # kawaii-wiki.ts
 
@@ -20,7 +19,7 @@ Your wiki is the main character. kawaii-wiki.ts stays in the background as a
 small, dependable foundation that people, developers, and AI can improve
 together.
 
-[Official documentation](https://kawaii-wiki-ts-docs.up.railway.app/docs/home) ·
+[Official documentation](../home.en.md) ·
 [Documentation source](https://github.com/kawaii-wiki/kawaii-wiki.ts-doc) ·
 [Releases](https://github.com/kawaii-wiki/kawaii-wiki.ts/releases) ·
 [Issues](https://github.com/kawaii-wiki/kawaii-wiki.ts/issues)
@@ -35,7 +34,7 @@ docker run -d --name kawaii-wiki --restart unless-stopped \
   -p 4000:4000 \
   -v kawaii-wiki-data:/data \
   -e KAWAII_WIKI_FTS_TOKENIZER=trigram \
-  ghcr.io/hjosugi/kawaii-wiki.ts:1
+  ghcr.io/kawaii-wiki/kawaii-wiki.ts:1
 ```
 
 Open <http://localhost:4000/setup>. The container creates a secure JWT secret
@@ -62,7 +61,7 @@ another exact release) before running Compose.
 
 Detailed installation, configuration, backup, restore, Railway, Git mirror,
 API, administration, and development guides live in the
-[official documentation](https://kawaii-wiki-ts-docs.up.railway.app/docs/home).
+[official documentation](../home.en.md).
 Their Markdown source is maintained in
 [`kawaii-wiki/kawaii-wiki.ts-doc`](https://github.com/kawaii-wiki/kawaii-wiki.ts-doc).
 
@@ -73,9 +72,9 @@ bun install
 bun run dev
 ```
 
-See [Contributing](https://kawaii-wiki-ts-docs.up.railway.app/docs/contributing)
-before opening a pull request. Security reports follow [SECURITY.md](SECURITY.md).
+See [Contributing](../contributing.en.md)
+before opening a pull request. Security reports follow [SECURITY.md](security.md).
 
 ## License
 
-[0BSD](LICENSE) — use, copy, modify, and distribute it freely.
+[0BSD](https://github.com/kawaii-wiki/kawaii-wiki.ts/blob/main/LICENSE) — use, copy, modify, and distribute it freely.
