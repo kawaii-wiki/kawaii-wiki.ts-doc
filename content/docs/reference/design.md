@@ -13,7 +13,7 @@ toc: true
 # kawaii-wiki.ts — Design & Architecture
 
 The big picture and the *why*. For setup and a one-minute overview see the
-[README](../README.md); for implementation status and roadmap see [HANDOFF.md](HANDOFF.md).
+[README](readme.md); for implementation status and roadmap see [HANDOFF.md](handoff.md).
 
 ## Why it's different from Wiki.js
 

@@ -20,7 +20,7 @@ docker run -d --name kawaii-wiki --restart unless-stopped \
   -p 4000:4000 \
   -v kawaii-wiki-data:/data \
   -e KAWAII_WIKI_FTS_TOKENIZER=trigram \
-  ghcr.io/hjosugi/kawaii-wiki.ts:1
+  ghcr.io/kawaii-wiki/kawaii-wiki.ts:1
 ```
 
 ブラウザで [http://localhost:4000/setup](http://localhost:4000/setup) を開きます。初回起動時に安全なJWT secretが `/data/.jwt-secret` へ自動生成され、同じVolumeを使う限り保持されます。
@@ -39,4 +39,4 @@ docker compose up -d
 
 本番ではHTTPS、永続Volume、定期バックアップ、固定バージョンタグを使います。外部Secret管理を利用する場合は `JWT_SECRET` を32バイト以上のランダム値として明示できます。
 
-安定版を固定する場合、現在の最新タグは `1.0.32` です。ソースの `main` にのみ存在する未リリース機能との違いは [[docs/database-and-search|データベースと検索]] を確認してください。
+版を固定する場合は、[リリース一覧](https://github.com/kawaii-wiki/kawaii-wiki.ts/releases)の版番号を `:1` の代わりに指定してください。
