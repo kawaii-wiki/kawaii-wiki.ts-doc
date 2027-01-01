@@ -2,11 +2,17 @@
 import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
 import { writePages } from './pages.mjs'
+import { releaseDocuments } from './source.mjs'
 
-const sidebar = writePages(join(import.meta.dirname, '..', 'content'), join(import.meta.dirname, 'pages'))
+const root = join(import.meta.dirname, '..')
+const release = releaseDocuments(root)
+const sidebar = writePages(join(root, 'content'), join(import.meta.dirname, 'pages'), release)
 
 // The function is sent to the reader's browser, so it names everything that it uses.
-const editAddress = ({ frontmatter }) => `https://github.com/kawaii-wiki/kawaii-wiki.ts-doc/edit/main/content/${frontmatter.editPath}`
+const editAddress = ({ frontmatter }) => frontmatter.editUrl
+
+/** Headings are addressed as GitHub addresses them, which is how the documents link to each other. */
+const slugify = (heading) => heading.trim().toLowerCase().replace(/[^\p{L}\p{M}\p{N}\s_-]/gu, '').replace(/\s/g, '-')
 
 export default defineConfig({
   title: 'kawaii-wiki.ts',
@@ -14,7 +20,7 @@ export default defineConfig({
   srcDir: '.vitepress/pages',
   // The guides show the address of a Wiki that the reader runs.
   ignoreDeadLinks: 'localhostLinks',
-  markdown: { languageAlias: { env: 'ini' } },
+  markdown: { languageAlias: { env: 'ini' }, anchor: { slugify }, headers: { slugify }, toc: { slugify } },
   locales: {
     root: {
       label: '日本語',

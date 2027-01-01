@@ -14,7 +14,9 @@
 2. 先頭の frontmatter を残して本文を編集します。
 3. `main` へ commit すると、[ワークフロー](.github/workflows/pages.yml)がサイトを作り直して公開します。
 
-日本語と英語は別のファイルです。`name.md` と `name.en.md`、`reference/` では `name.ja.md` と `name.md` の組です。ページ間は `[[docs/name|表示名]]` か相対リンクでつなぎます。
+日本語と英語は別のファイルです。`name.md` と `name.en.md`、`reference/` では `name.ja.md` と `name.md` の組です。
+
+**資料 (`reference/`) の大部分は、ここではなく本体の [`docs/`](https://github.com/kawaii-wiki/kawaii-wiki.ts/tree/main/docs) を直します。** ビルドのたびに最新リリースの内容を取り込み、毎日 1 回公開し直します。このリポジトリに置くのは、本体にないページと翻訳だけです。手元の本体から試すときは `KAWAII_WIKI_SOURCE=../kawaii-wiki.ts bun run build` を使います。ページ間は `[[docs/name|表示名]]` か相対リンクでつなぎます。
 
 ## 手元で確かめる
 
