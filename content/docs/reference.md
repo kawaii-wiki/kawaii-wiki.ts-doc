@@ -10,10 +10,28 @@ toc: true
 
 # リポジトリ原文
 
-このセクションはGitHubで管理している開発・運用Markdownの同期版です。日本語版がある資料は日本語へ直接リンクし、未翻訳の資料には「英語原文」と明記しています。通常は利用者向けガイドを読み、厳密な設定値、設計判断、API互換性、RFCを確認するときに参照してください。
+このセクションには、本体の最新リリースに含まれる資料をそのまま載せています。日本語版がない資料には「英語原文」と明記しています。
+
+## 機能と移行
+
+- [[docs/reference/bases.ja|データベース (Bases)]]
+- [[docs/reference/spaces.ja|スペース]]
+- [[docs/reference/page-access.ja|ページの制限と公開リンク]]
+- [[docs/reference/blocks.ja|表・カラム・ラベル・カード・図]]
+- [[docs/reference/synced-blocks.ja|同期ブロック]]
+- [[docs/reference/documents.ja|Word・PDF の取り込み]]
+- [[docs/reference/confluence.ja|Confluence からの取り込み]]
+- [[docs/reference/notion.ja|Notion からの移行]]
+- [[docs/reference/migration.ja|インポートジョブ]]
+- [[docs/reference/migration-cutover.ja|Confluence からの切り替え]]
+- [[docs/reference/enterprise-auth.ja|SAML・LDAP・SCIM]]
+- [[docs/reference/ai.ja|AI 機能]]
+- [[docs/reference/mcp.ja|MCP サーバー]]
+
+## 運用・開発
 
 - [[docs/reference/readme.ja|README]] — プロジェクト概要と最短のDocker起動手順。
-- [[docs/reference/changelog|変更履歴（英語原文）]] — リリースごとの追加・変更・セキュリティ修正。
+- [[docs/reference/changelog.ja|変更履歴（英語）]] — リリースごとの追加・変更・セキュリティ修正。
 - [[docs/reference/configuration.ja|環境変数リファレンス]] — サーバー設定とSecretの完全な一覧。
 - [[docs/reference/upgrading.ja|更新とロールバック]] — バックアップを前提とした安全な更新手順。
 - [[docs/reference/api.ja|API互換性ポリシー]] — REST/OpenAPIの1.x安定性方針。
